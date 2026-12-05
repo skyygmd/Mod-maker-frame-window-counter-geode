@@ -2,13 +2,16 @@ name: Build Geode Mod
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [main, master]
   pull_request:
-    branches: [ main, master ]
+    branches: [main, master]
   workflow_dispatch:
 
 jobs:
   build:
+    name: ${{ matrix.config.name }}
+    runs-on: ubuntu-latest
+
     strategy:
       fail-fast: false
       matrix:
@@ -17,9 +20,6 @@ jobs:
             target: Android32
           - name: Android64
             target: Android64
-
-    name: ${{ matrix.config.name }}
-    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
@@ -34,4 +34,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.config.name }}-mod
-          path: build
+          path: build~

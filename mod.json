@@ -1,15 +1,9 @@
 {
-    "geode": "5.10.1",
-    "gd": {
-        "android": "2.2081"
-    },
-    "id": "nangd.frame_window_counter",
-    "version": "1.0.0",
-    "name": "NaN GD Frame Counter (Android Only)",
-    "developer": "NanGD",
-    "description": "Android-exclusive 240Hz frame window timing HUD with dynamic internal audio shifts.",
-    "dependencies": [],
-    "resources": {
-        "sfx": []
-    }
+    "geode": "5.0.0",
+    "version": "v1.0.0",
+    "id": "ash.opframewindowcounter",
+    "name": "OP Frame Window Counter",
+    "developer": "Ash",
+    "description": "A frame window counter for Geometry Dash.",
+    "tags": ["utility"]
 }
